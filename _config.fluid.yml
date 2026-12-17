@@ -12,6 +12,8 @@ index:
 
 post:
   banner_img: /images/back.webp
+  toc:
+    placement: left
   comments:
     enable: true
     type: disqus
