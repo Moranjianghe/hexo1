@@ -1,1 +1,1 @@
-hexo new "Hello World" --lang zh-TW
+npx hexo new "Hello World" --lang zh-TW
